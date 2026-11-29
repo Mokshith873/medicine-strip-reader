@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+medicines.db
+results.csv
+last_result.mp3
+sample/
+.vscode/
